@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "name": "BMW R 1250 GS Adventure",
+    "category": "Adventure",
+    "year": 2023,
+    "price": "₹23,40,000",
+    "color": "Triple Black Edition",
+    "mileage": "4,200 km",
+    "engine": "1254 cc",
+    "power": "136 HP",
+    "transmission": "6-speed manual",
+    "owners": 1,
+    "specs": {
+      "ecu": "Checked & Calibrated",
+      "tires": "Metzeler Karoo 3 (90% life)",
+      "service": "Done at BMW Motorrad Chennai (May 2026)",
+      "warranty": "BMW Premium Selection Warranty (12 months)"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Kawasaki Ninja ZX-10R",
+    "category": "Superbike",
+    "year": 2022,
+    "price": "₹18,50,000",
+    "color": "Lime Green / Carbon Gray",
+    "mileage": "6,800 km",
+    "engine": "998 cc",
+    "power": "203 HP",
+    "transmission": "6-speed manual with Quickshifter",
+    "owners": 1,
+    "specs": {
+      "ecu": "Stock ECU, Diagnostic Clean",
+      "tires": "Pirelli Diablo Supercorsa SP V3 (85% life)",
+      "service": "Done at Kawasaki Chennai (March 2026)",
+      "warranty": "Showroom Engine Warranty (6 months)"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Harley-Davidson Fat Boy 114",
+    "category": "Cruiser",
+    "year": 2021,
+    "price": "₹16,80,000",
+    "color": "Vivid Black / Chrome Trim",
+    "mileage": "8,100 km",
+    "engine": "1868 cc",
+    "power": "94 HP",
+    "transmission": "6-speed cruise drive",
+    "owners": 2,
+    "specs": {
+      "ecu": "Electronic Ignition System Diagnostic",
+      "tires": "Michelin Scorcher 11 (75% life)",
+      "service": "Done at Harley-Davidson Chennai (April 2026)",
+      "warranty": "Showroom Engine Warranty (3 months)"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Ducati Monster 937",
+    "category": "Premium Commuter",
+    "year": 2023,
+    "price": "₹11,20,000",
+    "color": "Aviator Grey with Red Wheels",
+    "mileage": "3,100 km",
+    "engine": "937 cc",
+    "power": "111 HP",
+    "transmission": "6-speed with Ducati Quick Shift",
+    "owners": 1,
+    "specs": {
+      "ecu": "Factory Map, Upgraded DTC firmware",
+      "tires": "Pirelli Diablo Rosso III (85% life)",
+      "service": "Done at Ducati Chennai (January 2026)",
+      "warranty": "Ever Red Warranty (12 months)"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Triumph Bonneville T120",
+    "category": "Cruiser",
+    "year": 2022,
+    "price": "₹9,80,000",
+    "color": "Jet Black / Fusion White",
+    "mileage": "10,500 km",
+    "engine": "1200 cc",
+    "power": "80 HP",
+    "transmission": "6-speed manual",
+    "owners": 1,
+    "specs": {
+      "ecu": "Triumph Engine Map Diagnostic Check",
+      "tires": "Pirelli Phantom Sportscomp (70% life)",
+      "service": "Done at Triumph Chennai (February 2026)",
+      "warranty": "None"
+    }
+  },
+  {
+    "id": 6,
+    "name": "KTM 390 Adventure",
+    "category": "Adventure",
+    "year": 2022,
+    "price": "₹3,20,000",
+    "color": "Factory Orange / Blue",
+    "mileage": "12,000 km",
+    "engine": "373 cc",
+    "power": "43 HP",
+    "transmission": "6-speed with Quickshifter+",
+    "owners": 1,
+    "specs": {
+      "ecu": "Updated Quickshifter Firmware",
+      "tires": "Metzeler Tourance (70% life)",
+      "service": "Done at KTM Madipakkam (June 2026)",
+      "warranty": "Showroom Engine Warranty (3 months)"
+    }
+  }
+]
